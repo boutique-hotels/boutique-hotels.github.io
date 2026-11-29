@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-29T06:16+09:00"
+    "generatedAt": "2026-11-29T11:35+09:00"
   },
   "hotels": [
     {
@@ -857,9 +857,9 @@
             "plan_name": "【本日の予約】スタンダードご宿泊プラン（日～木・祝｜21時～翌11時）",
             "plan_type": "宿泊",
             "room_rank_name": "スイートタイプ",
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "売切れ"
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥18,300"
           },
           {
             "plan_name": "【本日の予約】スタンダードご宿泊プラン（日～木・祝｜21時～翌11時）",
@@ -1091,9 +1091,9 @@
             "plan_name": "【当日限定】訳ありご宿泊プラン 23時～チェックイン（日～木）",
             "plan_type": "宿泊",
             "room_rank_name": "バリュー",
-            "stock_text": "あと1室",
-            "stock_count": 1,
-            "charge_text": "￥9,900"
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
           },
           {
             "plan_name": "【当日限定】スタンダード ご宿泊プラン（日～木）",
@@ -1152,8 +1152,8 @@
             "charge_text": "売切れ"
           }
         ],
-        "max_stock": 1,
-        "has_vacancy": true
+        "max_stock": null,
+        "has_vacancy": null
       }
     },
     {
@@ -2950,9 +2950,26 @@
         "count": 33
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "特別宿泊プラン ＜チェックイン21時より＞",
+            "plan_type": "宿泊",
+            "room_rank_name": null,
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥13,900"
+          },
+          {
+            "plan_name": "レイトチェックインプラン ＜チェックイン24時より＞",
+            "plan_type": "宿泊",
+            "room_rank_name": null,
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥13,900"
+          }
+        ],
+        "max_stock": 1,
+        "has_vacancy": true
       }
     },
     {
@@ -3478,9 +3495,26 @@
         "count": 19
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "【当日予約限定！】 宿泊プラン",
+            "plan_type": "宿泊",
+            "room_rank_name": null,
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥12,000"
+          },
+          {
+            "plan_name": "【当日予約限定価格！】  レイトチェックインプラン 【チェックイン24時～】",
+            "plan_type": "宿泊",
+            "room_rank_name": null,
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥12,000"
+          }
+        ],
+        "max_stock": 1,
+        "has_vacancy": true
       }
     },
     {
@@ -5885,9 +5919,26 @@
         "count": 73
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "【日曜・平日限定】お得な当日レイトステイプラン(スタンダードルーム)",
+            "plan_type": "宿泊",
+            "room_rank_name": null,
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥14,000"
+          },
+          {
+            "plan_name": "【日曜・平日限定】お得な当日レイトステイプラン(スパルーム)",
+            "plan_type": "宿泊",
+            "room_rank_name": null,
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥16,200"
+          }
+        ],
+        "max_stock": 1,
+        "has_vacancy": true
       }
     },
     {
@@ -10514,9 +10565,18 @@
         "count": 27
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "【日曜・祝日】サンデーSP当日宿泊予約ハピホテ限定",
+            "plan_type": "宿泊",
+            "room_rank_name": null,
+            "stock_text": "あと2室",
+            "stock_count": 2,
+            "charge_text": "￥9,980"
+          }
+        ],
+        "max_stock": 2,
+        "has_vacancy": true
       }
     },
     {
