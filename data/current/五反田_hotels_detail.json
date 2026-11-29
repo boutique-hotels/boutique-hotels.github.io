@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-29T11:36+09:00"
+    "generatedAt": "2026-11-29T19:57+09:00"
   },
   "hotels": [
     {
@@ -2233,14 +2233,6 @@
             "stock_text": "あと2室",
             "stock_count": 2,
             "charge_text": "￥18,900"
-          },
-          {
-            "plan_name": "【当日限定】グレイス宿泊プラン【日～木・祝日】",
-            "plan_type": "宿泊",
-            "room_rank_name": "グレイス",
-            "stock_text": "あと2室",
-            "stock_count": 2,
-            "charge_text": "￥17,900"
           },
           {
             "plan_name": "【当日限定】スーペリア宿泊プラン【日～木・祝日】",
