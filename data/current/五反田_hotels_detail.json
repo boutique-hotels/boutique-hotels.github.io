@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-30T10:19+09:00"
+    "generatedAt": "2026-11-30T19:32+09:00"
   },
   "hotels": [
     {
@@ -307,7 +307,7 @@
           "type_name": "STANDARD",
           "rank_id": 1,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r801.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 208,
@@ -323,7 +323,7 @@
           "type_name": "MODERATE",
           "rank_id": 2,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r303.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 306,
@@ -347,7 +347,7 @@
           "type_name": "MODERATE",
           "rank_id": 2,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r403.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 406,
@@ -379,7 +379,7 @@
           "type_name": "MODERATE",
           "rank_id": 2,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r606.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 302,
@@ -395,7 +395,7 @@
           "type_name": "SUPERIOR",
           "rank_id": 3,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r402.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 501,
@@ -419,7 +419,7 @@
           "type_name": "SUPERIOR",
           "rank_id": 3,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r602.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 203,
@@ -475,7 +475,7 @@
           "type_name": "LUXURY",
           "rank_id": 5,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r206.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 307,
@@ -507,7 +507,7 @@
           "type_name": "LUXURY",
           "rank_id": 5,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r607.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 202,
@@ -547,7 +547,7 @@
           "type_name": "EXECUTIVE",
           "rank_id": 6,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r405.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 409,
@@ -555,7 +555,7 @@
           "type_name": "EXECUTIVE",
           "rank_id": 6,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r409.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 505,
@@ -563,7 +563,7 @@
           "type_name": "EXECUTIVE",
           "rank_id": 6,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r505.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 605,
@@ -571,7 +571,7 @@
           "type_name": "EXECUTIVE",
           "rank_id": 6,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r605.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 609,
@@ -579,7 +579,7 @@
           "type_name": "EXECUTIVE",
           "rank_id": 6,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r609.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 201,
@@ -587,7 +587,7 @@
           "type_name": "CONCEPT",
           "rank_id": 7,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r201.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 207,
@@ -603,7 +603,7 @@
           "type_name": "CONCEPT",
           "rank_id": 7,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r308.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 408,
@@ -627,7 +627,7 @@
           "type_name": "CONCEPT",
           "rank_id": 7,
           "image": "https://happyhotel.jp/hotenavi/sara-gra/image/r608.jpg",
-          "keep_flag": 1
+          "keep_flag": 0
         },
         {
           "room_no": 702,
@@ -968,7 +968,7 @@
               "week": "【全日】",
               "timePrice": [
                 {
-                  "price": "￥4,800～￥6,200",
+                  "price": "￥5,000～￥6,400",
                   "timeZone": "5:00～20:00の間で最大 2時間ご利用"
                 }
               ]
@@ -983,7 +983,7 @@
               "week": "【全日】",
               "timePrice": [
                 {
-                  "price": "￥7,000～￥11,100",
+                  "price": "￥7,500～￥12,000",
                   "timeZone": "5:00～翌 1:00の間で最大 3時間ご利用"
                 }
               ]
@@ -998,7 +998,7 @@
               "week": "【月～金・祝・祝前】",
               "timePrice": [
                 {
-                  "price": "￥7,000～￥11,100",
+                  "price": "￥7,500～￥12,000",
                   "timeZone": "5:00～17:00の間で最大 12時間ご利用"
                 }
               ]
@@ -1007,7 +1007,7 @@
               "week": "【土】",
               "timePrice": [
                 {
-                  "price": "￥7,000～￥11,100",
+                  "price": "￥7,500～￥12,000",
                   "timeZone": "5:00～15:00の間で最大 10時間ご利用"
                 }
               ]
@@ -1022,7 +1022,7 @@
               "week": "【月～金・祝前】",
               "timePrice": [
                 {
-                  "price": "￥7,000～￥11,100",
+                  "price": "￥7,500～￥12,000",
                   "timeZone": "12:00～20:00の間で最大 8時間ご利用"
                 }
               ]
@@ -1031,7 +1031,7 @@
               "week": "【土】",
               "timePrice": [
                 {
-                  "price": "￥7,000～￥11,100",
+                  "price": "￥7,500～￥12,000",
                   "timeZone": "12:00～18:00の間で最大 6時間ご利用"
                 }
               ]
@@ -1040,7 +1040,7 @@
               "week": "【日・祝日】",
               "timePrice": [
                 {
-                  "price": "￥7,000～￥11,100",
+                  "price": "￥7,500～￥12,000",
                   "timeZone": "12:00～22:00の間で最大 10時間ご利用"
                 }
               ]
@@ -1055,7 +1055,7 @@
               "week": "【月～土・祝前】",
               "timePrice": [
                 {
-                  "price": "￥9,800～￥16,300",
+                  "price": "￥10,800～￥18,000",
                   "timeZone": "19:00～翌 12:00の間で最大 17時間ご利用"
                 }
               ]
@@ -1064,7 +1064,7 @@
               "week": "【日・祝日】",
               "timePrice": [
                 {
-                  "price": "￥9,800～￥16,300",
+                  "price": "￥10,800～￥18,000",
                   "timeZone": "16:00～翌 12:00の間で最大 20時間ご利用"
                 }
               ]
@@ -1079,7 +1079,7 @@
               "week": "【月～木・日・祝日】",
               "timePrice": [
                 {
-                  "price": "￥9,800～￥16,300",
+                  "price": "￥10,800～￥18,000",
                   "timeZone": "1:00～14:00の間で最大 13時間ご利用"
                 }
               ]
