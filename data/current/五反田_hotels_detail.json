@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-06T07:50+09:00"
+    "generatedAt": "2026-12-06T12:50+09:00"
   },
   "hotels": [
     {
@@ -2692,9 +2692,34 @@
         "count": 4
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "【当日限定】ラグジュアリー宿泊プラン【日～木・祝日】",
+            "plan_type": "宿泊",
+            "room_rank_name": "ラグジュアリー",
+            "stock_text": "あと2室",
+            "stock_count": 2,
+            "charge_text": "￥18,900"
+          },
+          {
+            "plan_name": "【当日限定】グレイス宿泊プラン【日～木・祝日】",
+            "plan_type": "宿泊",
+            "room_rank_name": "グレイス",
+            "stock_text": "あと2室",
+            "stock_count": 2,
+            "charge_text": "￥17,900"
+          },
+          {
+            "plan_name": "【当日限定】スーペリア宿泊プラン【日～木・祝日】",
+            "plan_type": "宿泊",
+            "room_rank_name": "スーペリア",
+            "stock_text": "あと2室",
+            "stock_count": 2,
+            "charge_text": "￥16,900"
+          }
+        ],
+        "max_stock": 2,
+        "has_vacancy": true
       }
     },
     {
