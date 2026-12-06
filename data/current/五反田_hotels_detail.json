@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-06T12:50+09:00"
+    "generatedAt": "2026-12-06T22:10+09:00"
   },
   "hotels": [
     {
@@ -2122,7 +2122,7 @@
           "type_name": "ランク5",
           "rank_id": 5,
           "image": "https://happyhotel.jp/hotenavi/b-side/image/r501.jpg",
-          "keep_flag": 0
+          "keep_flag": 1
         },
         {
           "room_no": 602,
@@ -2146,7 +2146,7 @@
           "type_name": "ランク6",
           "rank_id": 6,
           "image": "https://happyhotel.jp/hotenavi/b-side/image/r503.jpg",
-          "keep_flag": 0
+          "keep_flag": 1
         },
         {
           "room_no": 603,
@@ -2162,7 +2162,7 @@
           "type_name": "ランク7",
           "rank_id": 7,
           "image": "https://happyhotel.jp/hotenavi/b-side/image/r605.jpg",
-          "keep_flag": 0
+          "keep_flag": 1
         }
       ],
       "access": {
@@ -2692,34 +2692,9 @@
         "count": 4
       },
       "vacancy": {
-        "details": [
-          {
-            "plan_name": "【当日限定】ラグジュアリー宿泊プラン【日～木・祝日】",
-            "plan_type": "宿泊",
-            "room_rank_name": "ラグジュアリー",
-            "stock_text": "あと2室",
-            "stock_count": 2,
-            "charge_text": "￥18,900"
-          },
-          {
-            "plan_name": "【当日限定】グレイス宿泊プラン【日～木・祝日】",
-            "plan_type": "宿泊",
-            "room_rank_name": "グレイス",
-            "stock_text": "あと2室",
-            "stock_count": 2,
-            "charge_text": "￥17,900"
-          },
-          {
-            "plan_name": "【当日限定】スーペリア宿泊プラン【日～木・祝日】",
-            "plan_type": "宿泊",
-            "room_rank_name": "スーペリア",
-            "stock_text": "あと2室",
-            "stock_count": 2,
-            "charge_text": "￥16,900"
-          }
-        ],
-        "max_stock": 2,
-        "has_vacancy": true
+        "details": [],
+        "max_stock": null,
+        "has_vacancy": null
       }
     },
     {
@@ -2974,12 +2949,12 @@
             "plan_name": " 【当日限定】お得な素泊まりプラン【平日・日祝限定】",
             "plan_type": "宿泊",
             "room_rank_name": "Ctype",
-            "stock_text": "あと4室",
-            "stock_count": 4,
+            "stock_text": "あと3室",
+            "stock_count": 3,
             "charge_text": "￥13,000"
           }
         ],
-        "max_stock": 4,
+        "max_stock": 3,
         "has_vacancy": true
       }
     },
