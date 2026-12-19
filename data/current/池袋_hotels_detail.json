@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-19T15:07+09:00"
+    "generatedAt": "2026-12-19T20:54+09:00"
   },
   "hotels": [
     {
@@ -2961,21 +2961,21 @@
             "plan_name": "特日【当日限定★】Aランク宿泊プラン",
             "plan_type": "宿泊",
             "room_rank_name": "Atype",
-            "stock_text": "あと1室",
-            "stock_count": 1,
-            "charge_text": "￥18,800"
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
           },
           {
             "plan_name": "特日【当日限定★】Bランク宿泊プラン",
             "plan_type": "宿泊",
             "room_rank_name": "Btype",
-            "stock_text": "あと1室",
-            "stock_count": 1,
-            "charge_text": "￥19,800"
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
           }
         ],
-        "max_stock": 1,
-        "has_vacancy": true
+        "max_stock": null,
+        "has_vacancy": null
       }
     },
     {
@@ -3722,9 +3722,26 @@
         "count": 4
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "Xmas～年末年始限定！当日22時チェックイン素泊まりプラン！",
+            "plan_type": "宿泊",
+            "room_rank_name": "全部屋均一",
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
+          },
+          {
+            "plan_name": "特日限定！当日予約22時チェックイン素泊まりプラン！",
+            "plan_type": "宿泊",
+            "room_rank_name": "全部屋均一",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥14,800"
+          }
+        ],
+        "max_stock": 1,
+        "has_vacancy": true
       }
     },
     {

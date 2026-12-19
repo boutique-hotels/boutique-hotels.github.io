@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-19T15:09+09:00"
+    "generatedAt": "2026-12-19T20:56+09:00"
   },
   "hotels": [
     {
@@ -4689,22 +4689,6 @@
           {
             "plan_name": "★【当日予約】待ち時間0分!! スタンダードご宿泊プラン（土曜・連休・特日）",
             "plan_type": "宿泊",
-            "room_rank_name": "スーペリアタイプ　禁煙",
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "売切れ"
-          },
-          {
-            "plan_name": "★《当日予約》昼から4時間利用 デイユースプラン（土・日・祝・連休）",
-            "plan_type": "休憩",
-            "room_rank_name": "スーペリアタイプ　喫煙",
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "売切れ"
-          },
-          {
-            "plan_name": "★《当日予約》昼から4時間利用 デイユースプラン（土・日・祝・連休）",
-            "plan_type": "休憩",
             "room_rank_name": "スーペリアタイプ　禁煙",
             "stock_text": "売切れ",
             "stock_count": null,
@@ -10879,16 +10863,7 @@
         "count": 62
       },
       "vacancy": {
-        "details": [
-          {
-            "plan_name": "ハピホテ限定 当日予約プラン（週末1部）",
-            "plan_type": "宿泊",
-            "room_rank_name": null,
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "￥23,650"
-          }
-        ],
+        "details": [],
         "max_stock": null,
         "has_vacancy": null
       }
