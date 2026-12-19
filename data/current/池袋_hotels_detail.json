@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-19T10:08+09:00"
+    "generatedAt": "2026-12-19T15:07+09:00"
   },
   "hotels": [
     {
@@ -3722,18 +3722,9 @@
         "count": 4
       },
       "vacancy": {
-        "details": [
-          {
-            "plan_name": "土曜限定！当日予約22時チェックイン素泊まりプラン！",
-            "plan_type": "宿泊",
-            "room_rank_name": "全部屋均一",
-            "stock_text": "あと6室",
-            "stock_count": 6,
-            "charge_text": "￥11,800"
-          }
-        ],
-        "max_stock": 6,
-        "has_vacancy": true
+        "details": [],
+        "max_stock": null,
+        "has_vacancy": null
       }
     },
     {
