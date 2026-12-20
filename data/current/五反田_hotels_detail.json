@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-20T11:18+09:00"
+    "generatedAt": "2026-12-20T17:43+09:00"
   },
   "hotels": [
     {
@@ -2062,14 +2062,6 @@
             "stock_text": "あと2室",
             "stock_count": 2,
             "charge_text": "￥22,800"
-          },
-          {
-            "plan_name": "【当日限定】グレイス宿泊プラン【金・土・祝前】",
-            "plan_type": "宿泊",
-            "room_rank_name": "グレイス",
-            "stock_text": "あと2室",
-            "stock_count": 2,
-            "charge_text": "￥19,800"
           },
           {
             "plan_name": "金・土・祝前 限定！インペリアルスイート１８時チェックイン宿泊プラン ！",
