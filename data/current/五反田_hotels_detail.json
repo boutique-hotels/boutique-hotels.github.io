@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-20T08:25+09:00"
+    "generatedAt": "2026-12-20T11:18+09:00"
   },
   "hotels": [
     {
@@ -1586,12 +1586,12 @@
             "plan_name": "【当日限定】お得な素泊まりプラン！【金・土・祝前】",
             "plan_type": "宿泊",
             "room_rank_name": "Ctype",
-            "stock_text": "あと2室",
-            "stock_count": 2,
+            "stock_text": "あと4室",
+            "stock_count": 4,
             "charge_text": "￥17,800"
           }
         ],
-        "max_stock": 2,
+        "max_stock": 4,
         "has_vacancy": true
       }
     },
@@ -2054,9 +2054,34 @@
         "count": 4
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "【当日限定】ラグジュアリー宿泊プラン【金・土・祝前】",
+            "plan_type": "宿泊",
+            "room_rank_name": "ラグジュアリー",
+            "stock_text": "あと2室",
+            "stock_count": 2,
+            "charge_text": "￥22,800"
+          },
+          {
+            "plan_name": "【当日限定】グレイス宿泊プラン【金・土・祝前】",
+            "plan_type": "宿泊",
+            "room_rank_name": "グレイス",
+            "stock_text": "あと2室",
+            "stock_count": 2,
+            "charge_text": "￥19,800"
+          },
+          {
+            "plan_name": "金・土・祝前 限定！インペリアルスイート１８時チェックイン宿泊プラン ！",
+            "plan_type": "宿泊",
+            "room_rank_name": "インペリアルスイート",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥39,800"
+          }
+        ],
+        "max_stock": 2,
+        "has_vacancy": true
       }
     },
     {
