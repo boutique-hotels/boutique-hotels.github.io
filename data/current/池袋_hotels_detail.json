@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-21T04:32+09:00"
+    "generatedAt": "2026-12-21T07:43+09:00"
   },
   "hotels": [
     {
@@ -223,9 +223,82 @@
         "count": 72
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "【当日限定】ご宿泊プラン 20時～チェックイン (日～木・祝)",
+            "plan_type": "宿泊",
+            "room_rank_name": "バリューB(喫煙)",
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
+          },
+          {
+            "plan_name": "【当日限定】ご宿泊プラン 20時～チェックイン (日～木・祝)",
+            "plan_type": "宿泊",
+            "room_rank_name": "モデレート(禁煙)",
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
+          },
+          {
+            "plan_name": "【当日限定】ご宿泊プラン 20時～チェックイン (日～木・祝)",
+            "plan_type": "宿泊",
+            "room_rank_name": "モデレート(喫煙)",
+            "stock_text": "あと3室",
+            "stock_count": 3,
+            "charge_text": "￥13,800"
+          },
+          {
+            "plan_name": "【当日限定】デイユースプラン 夕方～夜の部 (土・日・祝)",
+            "plan_type": "休憩",
+            "room_rank_name": "バリューB(喫煙)",
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
+          },
+          {
+            "plan_name": "【当日限定】デイユースプラン 夕方～夜の部 (土・日・祝)",
+            "plan_type": "休憩",
+            "room_rank_name": "モデレート(禁煙)",
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
+          },
+          {
+            "plan_name": "【当日限定】デイユースプラン 夕方～夜の部 (土・日・祝)",
+            "plan_type": "休憩",
+            "room_rank_name": "モデレート(喫煙)",
+            "stock_text": "あと2室",
+            "stock_count": 2,
+            "charge_text": "￥8,300"
+          },
+          {
+            "plan_name": "【当日限定】デイユースプラン 昼の部 (土・日・祝)",
+            "plan_type": "休憩",
+            "room_rank_name": "バリューB(喫煙)",
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
+          },
+          {
+            "plan_name": "【当日限定】デイユースプラン 昼の部 (土・日・祝)",
+            "plan_type": "休憩",
+            "room_rank_name": "モデレート(禁煙)",
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
+          },
+          {
+            "plan_name": "【当日限定】デイユースプラン 昼の部 (土・日・祝)",
+            "plan_type": "休憩",
+            "room_rank_name": "モデレート(喫煙)",
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
+          }
+        ],
+        "max_stock": 3,
+        "has_vacancy": true
       }
     },
     {
@@ -677,9 +750,26 @@
         "count": 19
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "【金曜・祝前・特日】当日限定 21時～チェックイン スタンダードご宿泊プラン  ",
+            "plan_type": "宿泊",
+            "room_rank_name": "コンフォートタイプ",
+            "stock_text": "あと3室",
+            "stock_count": 3,
+            "charge_text": "￥15,800"
+          },
+          {
+            "plan_name": "【金曜・祝前・特日】当日限定 21時～チェックイン スタンダードご宿泊プラン  ",
+            "plan_type": "宿泊",
+            "room_rank_name": "モデレート禁煙タイプ",
+            "stock_text": "あと3室",
+            "stock_count": 3,
+            "charge_text": "￥16,800"
+          }
+        ],
+        "max_stock": 3,
+        "has_vacancy": true
       }
     },
     {
@@ -1035,9 +1125,34 @@
         "count": 13
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "【モデレート】土曜22時チェックインプラン",
+            "plan_type": "宿泊",
+            "room_rank_name": "モデレート",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥14,800"
+          },
+          {
+            "plan_name": "【ラグジュアリー】土曜22時チェックインプラン",
+            "plan_type": "宿泊",
+            "room_rank_name": "ラグジュアリー",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥15,800"
+          },
+          {
+            "plan_name": "【スタンダード】土曜22時チェックインプラン",
+            "plan_type": "宿泊",
+            "room_rank_name": "スタンダード",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥13,800"
+          }
+        ],
+        "max_stock": 1,
+        "has_vacancy": true
       }
     },
     {
@@ -2765,9 +2880,26 @@
         "count": 13
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "当日限定 休憩3時間プラン",
+            "plan_type": "休憩",
+            "room_rank_name": null,
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥4,800"
+          },
+          {
+            "plan_name": "当日宿泊プラン（月曜～木曜）  チェックイン21時～24時",
+            "plan_type": "宿泊",
+            "room_rank_name": null,
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥6,800"
+          }
+        ],
+        "max_stock": 1,
+        "has_vacancy": true
       }
     },
     {
@@ -3328,9 +3460,26 @@
         "count": 4
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "【土曜当日限定★】Bランク宿泊プラン",
+            "plan_type": "宿泊",
+            "room_rank_name": "Btype",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥16,800"
+          },
+          {
+            "plan_name": "【土曜当日限定★】Aランク宿泊プラン",
+            "plan_type": "宿泊",
+            "room_rank_name": "Atype",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥15,800"
+          }
+        ],
+        "max_stock": 1,
+        "has_vacancy": true
       }
     },
     {
@@ -4077,9 +4226,18 @@
         "count": 4
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "土曜限定！当日予約22時チェックイン素泊まりプラン！",
+            "plan_type": "宿泊",
+            "room_rank_name": "全部屋均一",
+            "stock_text": "あと6室",
+            "stock_count": 6,
+            "charge_text": "￥11,800"
+          }
+        ],
+        "max_stock": 6,
+        "has_vacancy": true
       }
     },
     {
