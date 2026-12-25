@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-25T06:15+09:00"
+    "generatedAt": "2026-12-25T10:42+09:00"
   },
   "hotels": [
     {
@@ -4041,9 +4041,26 @@
         "count": 34
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "当日限定 クリスマス特別予約レイトプラン 【チェックイン24時～】",
+            "plan_type": "宿泊",
+            "room_rank_name": null,
+            "stock_text": "あと2室",
+            "stock_count": 2,
+            "charge_text": "￥16,900"
+          },
+          {
+            "plan_name": "当日限定 クリスマス特別予約プラン 【チェックイン22時～】",
+            "plan_type": "宿泊",
+            "room_rank_name": null,
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥19,800"
+          }
+        ],
+        "max_stock": 2,
+        "has_vacancy": true
       }
     },
     {
@@ -5593,9 +5610,18 @@
         "count": 31
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "週末・祝日限定 宿泊プラン（混み合う週末でも大丈夫♪）",
+            "plan_type": "宿泊",
+            "room_rank_name": null,
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥17,400"
+          }
+        ],
+        "max_stock": 1,
+        "has_vacancy": true
       }
     },
     {
@@ -10647,9 +10673,18 @@
         "count": 62
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "ハピホテ限定 X'mas特別当日予約プラン（プレゼント付き）【喫煙】宿泊2部",
+            "plan_type": "宿泊",
+            "room_rank_name": null,
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥24,200"
+          }
+        ],
+        "max_stock": 1,
+        "has_vacancy": true
       }
     },
     {
