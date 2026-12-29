@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-29T03:54+09:00"
+    "generatedAt": "2026-12-29T11:20+09:00"
   },
   "hotels": [
     {
@@ -755,7 +755,16 @@
           "name": "ショートタイム",
           "priceInfo": [
             {
-              "week": "【全日】",
+              "week": "【日～木・祝】",
+              "timePrice": [
+                {
+                  "price": "￥4,800～￥6,200",
+                  "timeZone": "5:00～20:00の間で最大 2時間ご利用"
+                }
+              ]
+            },
+            {
+              "week": "【金・土・祝前】",
               "timePrice": [
                 {
                   "price": "￥5,000～￥6,400",
@@ -770,7 +779,16 @@
           "name": "休憩",
           "priceInfo": [
             {
-              "week": "【全日】",
+              "week": "【日～木・祝】",
+              "timePrice": [
+                {
+                  "price": "￥7,000～￥11,100",
+                  "timeZone": "5:00～翌 1:00の間で最大 3時間ご利用"
+                }
+              ]
+            },
+            {
+              "week": "【金・土・祝前】",
               "timePrice": [
                 {
                   "price": "￥7,500～￥12,000",
@@ -785,7 +803,16 @@
           "name": "サービスタイム1部",
           "priceInfo": [
             {
-              "week": "【月～金・祝・祝前】",
+              "week": "【日～木・祝】",
+              "timePrice": [
+                {
+                  "price": "￥7,000～￥11,100",
+                  "timeZone": "5:00～17:00の間で最大 12時間ご利用"
+                }
+              ]
+            },
+            {
+              "week": "【金・祝前】",
               "timePrice": [
                 {
                   "price": "￥7,500～￥12,000",
@@ -809,7 +836,16 @@
           "name": "サービスタイム2部",
           "priceInfo": [
             {
-              "week": "【月～金・祝前】",
+              "week": "【月～木】",
+              "timePrice": [
+                {
+                  "price": "￥7,000～￥11,100",
+                  "timeZone": "12:00～20:00の間で最大 8時間ご利用"
+                }
+              ]
+            },
+            {
+              "week": "【金・祝前】",
               "timePrice": [
                 {
                   "price": "￥7,500～￥12,000",
@@ -827,10 +863,10 @@
               ]
             },
             {
-              "week": "【日・祝日】",
+              "week": "【日・祝】",
               "timePrice": [
                 {
-                  "price": "￥7,500～￥12,000",
+                  "price": "￥7,000～￥11,100",
                   "timeZone": "12:00～22:00の間で最大 10時間ご利用"
                 }
               ]
@@ -842,7 +878,16 @@
           "name": "宿泊 1部",
           "priceInfo": [
             {
-              "week": "【月～土・祝前】",
+              "week": "【月～木】",
+              "timePrice": [
+                {
+                  "price": "￥9,800～￥16,300",
+                  "timeZone": "19:00～翌 12:00の間で最大 17時間ご利用"
+                }
+              ]
+            },
+            {
+              "week": "【金・土・祝前】",
               "timePrice": [
                 {
                   "price": "￥10,800～￥18,000",
@@ -851,10 +896,10 @@
               ]
             },
             {
-              "week": "【日・祝日】",
+              "week": "【日・祝】",
               "timePrice": [
                 {
-                  "price": "￥10,800～￥18,000",
+                  "price": "￥9,800～￥16,300",
                   "timeZone": "16:00～翌 12:00の間で最大 20時間ご利用"
                 }
               ]
@@ -866,10 +911,10 @@
           "name": "宿泊 2部",
           "priceInfo": [
             {
-              "week": "【月～木・日・祝日】",
+              "week": "【日～木・祝】",
               "timePrice": [
                 {
-                  "price": "￥10,800～￥18,000",
+                  "price": "￥9,800～￥16,300",
                   "timeZone": "1:00～14:00の間で最大 13時間ご利用"
                 }
               ]
@@ -1304,9 +1349,34 @@
         "count": 2
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "【当日限定】Aランク 年末年始 宿泊プラン",
+            "plan_type": "宿泊",
+            "room_rank_name": "Aランク",
+            "stock_text": "あと8室",
+            "stock_count": 8,
+            "charge_text": "￥16,000"
+          },
+          {
+            "plan_name": "【当日限定】Bランク 年末年始 宿泊プラン",
+            "plan_type": "宿泊",
+            "room_rank_name": "Bランク",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥17,000"
+          },
+          {
+            "plan_name": "【当日限定】Cランク 年末年始 宿泊プラン",
+            "plan_type": "宿泊",
+            "room_rank_name": "Cランク",
+            "stock_text": "あと2室",
+            "stock_count": 2,
+            "charge_text": "￥18,000"
+          }
+        ],
+        "max_stock": 8,
+        "has_vacancy": true
       }
     },
     {
