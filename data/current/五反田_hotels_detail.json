@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-30T02:54+09:00"
+    "generatedAt": "2026-12-30T08:24+09:00"
   },
   "hotels": [
     {
@@ -1349,9 +1349,34 @@
         "count": 2
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "【当日限定】Aランク 年末年始 宿泊プラン",
+            "plan_type": "宿泊",
+            "room_rank_name": "Aランク",
+            "stock_text": "あと7室",
+            "stock_count": 7,
+            "charge_text": "￥16,000"
+          },
+          {
+            "plan_name": "【当日限定】Bランク 年末年始 宿泊プラン",
+            "plan_type": "宿泊",
+            "room_rank_name": "Bランク",
+            "stock_text": "あと3室",
+            "stock_count": 3,
+            "charge_text": "￥17,000"
+          },
+          {
+            "plan_name": "【当日限定】Cランク 年末年始 宿泊プラン",
+            "plan_type": "宿泊",
+            "room_rank_name": "Cランク",
+            "stock_text": "あと4室",
+            "stock_count": 4,
+            "charge_text": "￥18,000"
+          }
+        ],
+        "max_stock": 7,
+        "has_vacancy": true
       }
     },
     {
