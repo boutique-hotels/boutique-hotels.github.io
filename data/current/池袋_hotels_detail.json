@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2027-01-01T11:35+09:00"
+    "generatedAt": "2027-01-01T19:08+09:00"
   },
   "hotels": [
     {
@@ -225,31 +225,55 @@
       "vacancy": {
         "details": [
           {
+            "plan_name": "【当日限定】ご宿泊プラン 21時～チェックイン (土・祝中)",
+            "plan_type": "宿泊",
+            "room_rank_name": "バリューB(喫煙)",
+            "stock_text": "あと2室",
+            "stock_count": 2,
+            "charge_text": "￥13,800"
+          },
+          {
+            "plan_name": "【当日限定】ご宿泊プラン 21時～チェックイン (土・祝中)",
+            "plan_type": "宿泊",
+            "room_rank_name": "モデレート(禁煙)",
+            "stock_text": "あと2室",
+            "stock_count": 2,
+            "charge_text": "￥17,800"
+          },
+          {
+            "plan_name": "【当日限定】ご宿泊プラン 21時～チェックイン (土・祝中)",
+            "plan_type": "宿泊",
+            "room_rank_name": "モデレート(喫煙)",
+            "stock_text": "あと2室",
+            "stock_count": 2,
+            "charge_text": "￥17,800"
+          },
+          {
             "plan_name": "【当日限定】ご宿泊プラン 22時～チェックイン (土・祝中)",
             "plan_type": "宿泊",
             "room_rank_name": "バリューB(喫煙)",
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "売切れ"
+            "stock_text": "あと2室",
+            "stock_count": 2,
+            "charge_text": "￥13,800"
           },
           {
             "plan_name": "【当日限定】ご宿泊プラン 22時～チェックイン (土・祝中)",
             "plan_type": "宿泊",
             "room_rank_name": "モデレート(禁煙)",
-            "stock_text": "あと1室",
-            "stock_count": 1,
+            "stock_text": "あと2室",
+            "stock_count": 2,
             "charge_text": "￥17,800"
           },
           {
             "plan_name": "【当日限定】ご宿泊プラン 22時～チェックイン (土・祝中)",
             "plan_type": "宿泊",
             "room_rank_name": "モデレート(喫煙)",
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "売切れ"
+            "stock_text": "あと2室",
+            "stock_count": 2,
+            "charge_text": "￥17,800"
           },
           {
-            "plan_name": "【当日限定】デイユースプラン 昼の部 (土・日・祝)",
+            "plan_name": "【当日限定】デイユースプラン 夕方～夜の部 (土・日・祝)",
             "plan_type": "休憩",
             "room_rank_name": "バリューB(喫煙)",
             "stock_text": "あと1室",
@@ -257,60 +281,12 @@
             "charge_text": "￥6,800"
           },
           {
-            "plan_name": "【当日限定】デイユースプラン 昼の部 (土・日・祝)",
+            "plan_name": "【当日限定】デイユースプラン 夕方～夜の部 (土・日・祝)",
             "plan_type": "休憩",
             "room_rank_name": "モデレート(禁煙)",
             "stock_text": "あと1室",
             "stock_count": 1,
             "charge_text": "￥8,300"
-          },
-          {
-            "plan_name": "【当日限定】デイユースプラン 昼の部 (土・日・祝)",
-            "plan_type": "休憩",
-            "room_rank_name": "モデレート(喫煙)",
-            "stock_text": "あと1室",
-            "stock_count": 1,
-            "charge_text": "￥8,300"
-          },
-          {
-            "plan_name": "【当日限定】ご宿泊プラン 21時～チェックイン (土・祝中)",
-            "plan_type": "宿泊",
-            "room_rank_name": "バリューB(喫煙)",
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "売切れ"
-          },
-          {
-            "plan_name": "【当日限定】ご宿泊プラン 21時～チェックイン (土・祝中)",
-            "plan_type": "宿泊",
-            "room_rank_name": "モデレート(禁煙)",
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "売切れ"
-          },
-          {
-            "plan_name": "【当日限定】ご宿泊プラン 21時～チェックイン (土・祝中)",
-            "plan_type": "宿泊",
-            "room_rank_name": "モデレート(喫煙)",
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "売切れ"
-          },
-          {
-            "plan_name": "【当日限定】デイユースプラン 夕方～夜の部 (土・日・祝)",
-            "plan_type": "休憩",
-            "room_rank_name": "バリューB(喫煙)",
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "売切れ"
-          },
-          {
-            "plan_name": "【当日限定】デイユースプラン 夕方～夜の部 (土・日・祝)",
-            "plan_type": "休憩",
-            "room_rank_name": "モデレート(禁煙)",
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "売切れ"
           },
           {
             "plan_name": "【当日限定】デイユースプラン 夕方～夜の部 (土・日・祝)",
@@ -321,7 +297,7 @@
             "charge_text": "売切れ"
           }
         ],
-        "max_stock": 1,
+        "max_stock": 2,
         "has_vacancy": true
       }
     },
@@ -537,30 +513,6 @@
             "charge_text": "￥8,300"
           },
           {
-            "plan_name": "【月～金曜】当日限定 12：00～ スタンダードデイユースプラン",
-            "plan_type": "休憩",
-            "room_rank_name": "コンフォートタイプ",
-            "stock_text": "あと9室",
-            "stock_count": 9,
-            "charge_text": "￥7,800"
-          },
-          {
-            "plan_name": "【月～金曜】当日限定 12：00～ スタンダードデイユースプラン",
-            "plan_type": "休憩",
-            "room_rank_name": "モデレート禁煙タイプ",
-            "stock_text": "あと16室",
-            "stock_count": 16,
-            "charge_text": "￥8,300"
-          },
-          {
-            "plan_name": "【月～金曜】当日限定 12：00～ スタンダードデイユースプラン",
-            "plan_type": "休憩",
-            "room_rank_name": "スーペリアタイプ",
-            "stock_text": "あと5室",
-            "stock_count": 5,
-            "charge_text": "￥9,300"
-          },
-          {
             "plan_name": "【当日予約】スタンダードご宿泊プラン20時～(日～木)",
             "plan_type": "宿泊",
             "room_rank_name": "コンフォートタイプ",
@@ -591,9 +543,25 @@
             "stock_text": "あと1室",
             "stock_count": 1,
             "charge_text": "￥14,800"
+          },
+          {
+            "plan_name": "【月～金曜】当日限定 20：00～ スタンダードデイユースプラン ",
+            "plan_type": "休憩",
+            "room_rank_name": "コンフォートタイプ",
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
+          },
+          {
+            "plan_name": "【月～金曜】当日限定 20：00～ スタンダードデイユースプラン ",
+            "plan_type": "休憩",
+            "room_rank_name": "モデレート禁煙タイプ",
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
           }
         ],
-        "max_stock": 16,
+        "max_stock": 3,
         "has_vacancy": true
       }
     },

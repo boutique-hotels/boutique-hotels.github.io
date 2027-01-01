@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2027-01-01T11:37+09:00"
+    "generatedAt": "2027-01-01T19:10+09:00"
   },
   "hotels": [
     {
@@ -276,9 +276,58 @@
         "count": 118
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "【当日限定】デイユーススタンダードプラン（土日特日│17時～）",
+            "plan_type": "休憩",
+            "room_rank_name": "バリアンタイプ",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥12,300"
+          },
+          {
+            "plan_name": "【当日限定】デイユーススタンダードプラン（土日特日│17時～）",
+            "plan_type": "休憩",
+            "room_rank_name": "スイートタイプ",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥10,800"
+          },
+          {
+            "plan_name": "【当日限定】デイユーススタンダードプラン（土日特日│17時～）",
+            "plan_type": "休憩",
+            "room_rank_name": "プリティタイプ",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥10,300"
+          },
+          {
+            "plan_name": "【当日限定】朝食ビュッフェ＆ナイトバー付き お正月ご宿泊プラン（1/1-1/2｜18時～）",
+            "plan_type": "宿泊",
+            "room_rank_name": "バリアンタイプ",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥26,800"
+          },
+          {
+            "plan_name": "【当日限定】朝食ビュッフェ＆ナイトバー付き お正月ご宿泊プラン（1/1-1/2｜18時～）",
+            "plan_type": "宿泊",
+            "room_rank_name": "スイートタイプ",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥23,800"
+          },
+          {
+            "plan_name": "【当日限定】朝食ビュッフェ＆ナイトバー付き お正月ご宿泊プラン（1/1-1/2｜18時～）",
+            "plan_type": "宿泊",
+            "room_rank_name": "プリティタイプ",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥21,800"
+          }
+        ],
+        "max_stock": 1,
+        "has_vacancy": true
       }
     },
     {
@@ -1124,14 +1173,6 @@
       "vacancy": {
         "details": [
           {
-            "plan_name": "『本日の予約』昼デイユースプラン（12/31～1/2）",
-            "plan_type": "休憩",
-            "room_rank_name": "スイートタイプ",
-            "stock_text": "あと3室",
-            "stock_count": 3,
-            "charge_text": "￥10,800"
-          },
-          {
             "plan_name": "『本日の予約』当日スタンダードデイユースプラン 夜の部（12/31～1/2）",
             "plan_type": "休憩",
             "room_rank_name": "スイートタイプ",
@@ -1156,7 +1197,7 @@
             "charge_text": "￥22,800"
           }
         ],
-        "max_stock": 3,
+        "max_stock": 1,
         "has_vacancy": true
       }
     },
@@ -3982,6 +4023,38 @@
       "vacancy": {
         "details": [
           {
+            "plan_name": "【当日予約】アーリーチェックインご宿泊プラン（1/1.2）",
+            "plan_type": "宿泊",
+            "room_rank_name": "ピングプリティ禁煙",
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
+          },
+          {
+            "plan_name": "【当日予約】アーリーチェックインご宿泊プラン（1/1.2）",
+            "plan_type": "宿泊",
+            "room_rank_name": "ピングプリティ喫煙可",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥17,300"
+          },
+          {
+            "plan_name": "【当日予約】アーリーチェックインご宿泊プラン（1/1.2）",
+            "plan_type": "宿泊",
+            "room_rank_name": "バリュープラス喫煙可",
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
+          },
+          {
+            "plan_name": "【当日予約】アーリーチェックインご宿泊プラン（1/1.2）",
+            "plan_type": "宿泊",
+            "room_rank_name": "バリュー喫煙可",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥12,300"
+          },
+          {
             "plan_name": "《当日予約》夜の部 3時間デイユースプラン 18時～ （土・日・祝）",
             "plan_type": "休憩",
             "room_rank_name": "ピングプリティ禁煙",
@@ -4522,22 +4595,6 @@
       },
       "vacancy": {
         "details": [
-          {
-            "plan_name": "【まだ間に合う！】当日スタンダード・デイユースプラン 昼の部（金）",
-            "plan_type": "休憩",
-            "room_rank_name": "プリティタイプ 禁煙",
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "売切れ"
-          },
-          {
-            "plan_name": "【まだ間に合う！】当日スタンダード・デイユースプラン 昼の部（金）",
-            "plan_type": "休憩",
-            "room_rank_name": "プリティタイプ 喫煙",
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "売切れ"
-          },
           {
             "plan_name": "【1時間延長付き♪】お得な1時間延長付き当日宿泊プラン（金・祝前）",
             "plan_type": "宿泊",
@@ -5331,25 +5388,9 @@
             "plan_name": "★【当日予約】待ち時間0分!! スタンダードご宿泊プラン（土曜・連休・特日）",
             "plan_type": "宿泊",
             "room_rank_name": "スーペリアタイプ　禁煙",
-            "stock_text": "あと3室",
-            "stock_count": 3,
-            "charge_text": "￥21,800"
-          },
-          {
-            "plan_name": "★《当日予約》昼から4時間利用 デイユースプラン（土・日・祝・連休）",
-            "plan_type": "休憩",
-            "room_rank_name": "スーペリアタイプ　喫煙",
-            "stock_text": "あと3室",
-            "stock_count": 3,
-            "charge_text": "￥10,300"
-          },
-          {
-            "plan_name": "★《当日予約》昼から4時間利用 デイユースプラン（土・日・祝・連休）",
-            "plan_type": "休憩",
-            "room_rank_name": "スーペリアタイプ　禁煙",
-            "stock_text": "あと2室",
-            "stock_count": 2,
-            "charge_text": "￥10,300"
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
           }
         ],
         "max_stock": 5,
@@ -6267,15 +6308,15 @@
       "vacancy": {
         "details": [
           {
-            "plan_name": "【当日予約ご希望の方】18時～チェックインOK！ご宿泊プラン（土曜・連休）",
+            "plan_name": "【当日予約ご希望の方】23時～チェックインOK！ご宿泊プラン（土曜・連休）",
             "plan_type": "宿泊",
             "room_rank_name": "プリティ(ユニットバス)",
-            "stock_text": "あと1室",
-            "stock_count": 1,
-            "charge_text": "￥16,800"
+            "stock_text": "売切れ",
+            "stock_count": null,
+            "charge_text": "売切れ"
           },
           {
-            "plan_name": "【当日予約ご希望の方】18時～チェックインOK！ご宿泊プラン（土曜・連休）",
+            "plan_name": "【当日予約ご希望の方】23時～チェックインOK！ご宿泊プラン（土曜・連休）",
             "plan_type": "宿泊",
             "room_rank_name": "プリティ(ユニットバス)(禁煙ルーム)",
             "stock_text": "売切れ",
@@ -6283,7 +6324,7 @@
             "charge_text": "売切れ"
           },
           {
-            "plan_name": "【当日予約ご希望の方】18時～チェックインOK！ご宿泊プラン（土曜・連休）",
+            "plan_name": "【当日予約ご希望の方】23時～チェックインOK！ご宿泊プラン（土曜・連休）",
             "plan_type": "宿泊",
             "room_rank_name": "スーペリア(喫煙ルーム)",
             "stock_text": "あと1室",
@@ -6291,7 +6332,7 @@
             "charge_text": "￥19,800"
           },
           {
-            "plan_name": "【当日予約ご希望の方】18時～チェックインOK！ご宿泊プラン（土曜・連休）",
+            "plan_name": "【当日予約ご希望の方】23時～チェックインOK！ご宿泊プラン（土曜・連休）",
             "plan_type": "宿泊",
             "room_rank_name": "スーペリア(禁煙ルーム)",
             "stock_text": "あと1室",
@@ -6299,15 +6340,15 @@
             "charge_text": "￥19,800"
           },
           {
-            "plan_name": "【当日予約ご希望の方】18時～チェックインOK！ご宿泊プラン（土曜・連休）",
+            "plan_name": "【当日予約ご希望の方】23時～チェックインOK！ご宿泊プラン（土曜・連休）",
             "plan_type": "宿泊",
             "room_rank_name": "グレイス(露天風呂つき)",
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "売切れ"
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥22,800"
           },
           {
-            "plan_name": "【当日予約ご希望の方】18時～チェックインOK！ご宿泊プラン（土曜・連休）",
+            "plan_name": "【当日予約ご希望の方】23時～チェックインOK！ご宿泊プラン（土曜・連休）",
             "plan_type": "宿泊",
             "room_rank_name": "ロイヤル(露天風呂つき)(禁煙ルーム)",
             "stock_text": "売切れ",
@@ -6315,12 +6356,68 @@
             "charge_text": "売切れ"
           },
           {
-            "plan_name": "【当日予約ご希望の方】18時～チェックインOK！ご宿泊プラン（土曜・連休）",
+            "plan_name": "【当日予約ご希望の方】23時～チェックインOK！ご宿泊プラン（土曜・連休）",
             "plan_type": "宿泊",
             "room_rank_name": "ヴィラ(露天風呂つき)",
-            "stock_text": "売切れ",
-            "stock_count": null,
-            "charge_text": "売切れ"
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥28,800"
+          },
+          {
+            "plan_name": "【当日予約ご希望の方】23時～チェックインOK！ご宿泊プラン（土曜・連休）",
+            "plan_type": "宿泊",
+            "room_rank_name": "プリティ(ユニットバス)",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥24,800"
+          },
+          {
+            "plan_name": "【当日予約ご希望の方】23時～チェックインOK！ご宿泊プラン（土曜・連休）",
+            "plan_type": "宿泊",
+            "room_rank_name": "プリティ(ユニットバス)(禁煙ルーム)",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥24,800"
+          },
+          {
+            "plan_name": "【当日予約ご希望の方】23時～チェックインOK！ご宿泊プラン（土曜・連休）",
+            "plan_type": "宿泊",
+            "room_rank_name": "スーペリア(喫煙ルーム)",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥29,800"
+          },
+          {
+            "plan_name": "【当日予約ご希望の方】23時～チェックインOK！ご宿泊プラン（土曜・連休）",
+            "plan_type": "宿泊",
+            "room_rank_name": "スーペリア(禁煙ルーム)",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥29,800"
+          },
+          {
+            "plan_name": "【当日予約ご希望の方】23時～チェックインOK！ご宿泊プラン（土曜・連休）",
+            "plan_type": "宿泊",
+            "room_rank_name": "グレイス(露天風呂つき)",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥33,600"
+          },
+          {
+            "plan_name": "【当日予約ご希望の方】23時～チェックインOK！ご宿泊プラン（土曜・連休）",
+            "plan_type": "宿泊",
+            "room_rank_name": "ロイヤル(露天風呂つき)(禁煙ルーム)",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥36,600"
+          },
+          {
+            "plan_name": "【当日予約ご希望の方】23時～チェックインOK！ご宿泊プラン（土曜・連休）",
+            "plan_type": "宿泊",
+            "room_rank_name": "ヴィラ(露天風呂つき)",
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥42,600"
           }
         ],
         "max_stock": 1,
@@ -8583,13 +8680,13 @@
             "plan_name": "【日曜・祝日】サンデーSP当日宿泊予約ハピホテ限定",
             "plan_type": "宿泊",
             "room_rank_name": null,
-            "stock_text": "あと2室",
-            "stock_count": 2,
+            "stock_text": "売切れ",
+            "stock_count": null,
             "charge_text": "￥9,980"
           }
         ],
-        "max_stock": 2,
-        "has_vacancy": true
+        "max_stock": null,
+        "has_vacancy": null
       }
     },
     {
@@ -11061,9 +11158,18 @@
         "count": 25
       },
       "vacancy": {
-        "details": [],
-        "max_stock": null,
-        "has_vacancy": null
+        "details": [
+          {
+            "plan_name": "当日限定  ご宿泊プラン",
+            "plan_type": "宿泊",
+            "room_rank_name": null,
+            "stock_text": "あと1室",
+            "stock_count": 1,
+            "charge_text": "￥13,500"
+          }
+        ],
+        "max_stock": 1,
+        "has_vacancy": true
       }
     },
     {
