@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2027-01-02T08:30+09:00"
+    "generatedAt": "2027-01-02T12:39+09:00"
   },
   "hotels": [
     {
@@ -228,8 +228,8 @@
             "plan_name": "【当日限定】ご宿泊プラン 22時～チェックイン (土・祝中)",
             "plan_type": "宿泊",
             "room_rank_name": "バリューB(喫煙)",
-            "stock_text": "あと2室",
-            "stock_count": 2,
+            "stock_text": "あと1室",
+            "stock_count": 1,
             "charge_text": "￥13,800"
           },
           {
